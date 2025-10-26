@@ -1,0 +1,12 @@
+[submodule "hackmty-front"]
+	path = hackmty-front
+	url = https://github.com/hiramcastillo36/hackmty-front
+[submodule "hackmty-qr-vision"]
+	path = hackmty-qr-vision
+	url = https://github.com/hiramcastillo36/hackmty-qr-vision
+[submodule "hackmty-back"]
+	path = hackmty-back
+	url = https://github.com/hiramcastillo36/hackmty-back
+[submodule "pick-2-light"]
+	path = pick-2-light
+	url = https://github.com/0jeda/pick-2-light
